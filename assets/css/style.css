@@ -1147,18 +1147,19 @@ main {
    BACK TO TOP & COPYRIGHT / DISCLAIMER FOOTER
    ========================================================================== */
 .back-to-top {
-  padding: 54px 0 28px;
+  padding: 42px 0 18px;
   text-align: center;
 }
 
 .back-to-top a {
   display: inline-flex;
   align-items: center;
-  gap: 8px;
+  gap: 5px;
+  padding: 6px 10px;
   color: var(--nav-muted);
   font-family: var(--font-mono);
-  font-size: 11px;
-  letter-spacing: 0.14em;
+  font-size: 9.5px;
+  letter-spacing: 0.12em;
   text-transform: uppercase;
   transition: color 0.18s ease;
 }
