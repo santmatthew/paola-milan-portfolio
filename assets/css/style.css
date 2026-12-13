@@ -167,10 +167,10 @@ summary:focus-visible {
 }
 
 .logo {
-  font-size: var(--text-title);
+  font-size: clamp(54px, 4.8vw, 72px);
   font-weight: 300;
-  line-height: 0.94;
-  letter-spacing: -0.015em;
+  line-height: 0.86;
+  letter-spacing: -0.025em;
   color: var(--ink);
 }
 
@@ -874,6 +874,7 @@ main { flex: 1; min-width: 0; }
   .site-container { flex-direction: column; gap: 0; padding-top: 24px; }
   .sidebar-content { position: static; width: 100%; min-width: 0; padding-bottom: 20px; }
   .site-header { margin-bottom: 0; }
+  .logo { font-size: 40px; line-height: 0.92; }
   .site-nav { display: none; }
   .hamburger-btn { display: block; }
   main { width: 100%; }
