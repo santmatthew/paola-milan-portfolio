@@ -11,7 +11,7 @@ Static, portable-path build of `site/` designed for **GitHub Pages** (including 
    git init -b main
    git add .
    git commit -m "Deploy Paola Milan portfolio to GitHub Pages"
-   git remote add origin https://github.com/<username>/<repo-name>.git
+   git remote add origin git@github.com:<username>/<repo-name>.git
    git push -u origin main
    ```
 3. In GitHub, open **Settings → Pages**:
